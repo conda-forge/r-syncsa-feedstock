@@ -3,7 +3,7 @@
 
 package:
   name: r-syncsa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a2717d0b8897e0b139443dcfd09c1d43f42c6634876dec3a2316815895f9ff4d
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
